@@ -1,0 +1,166 @@
+html<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donatella Pizzería - Artesanal, Puro Sabor</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#111;color:#fff}
+header{background:#000;text-align:center;padding:30px 16px 20px}
+header img{width:260px;max-width:85%;border-radius:12px}
+header p{color:#D4A94E;margin-top:10px;letter-spacing:2px;font-weight:bold}
+.badge{display:inline-block;background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;font-weight:bold;margin-top:12px;font-size:14px}
+nav{background:#1a1a1a;display:flex;justify-content:center;gap:12px;padding:12px;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:bold;font-size:14px;background:#222;padding:8px 12px;border-radius:20px}
+.container{max-width:950px;margin:auto;padding:18px}
+h2{color:#D4A94E;font-size:30px;margin:32px 0 4px;text-transform:uppercase;letter-spacing:1px}
+.sub{color:#fff;font-size:20px;margin-bottom:14px;border-bottom:2px solid #D4A94E;padding-bottom:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}}
+.card{background:#1e1e1e;border:1px solid #333;border-radius:14px;padding:16px}
+.card h3{font-size:17px;text-transform:uppercase}
+.card p{color:#bbb;font-size:14px;margin-top:5px;line-height:1.4}
+.price{color:#D4A94E;font-weight:900;font-size:18px;margin-top:8px}
+.pill{display:inline-block;background:#D4A94E;color:#111;font-weight:900;padding:4px 10px;border-radius:20px;font-size:13px;margin-left:6px}
+table{width:100%;background:#1e1e1e;border-radius:14px;overflow:hidden;border-collapse:collapse}
+th,td{padding:12px;text-align:center;font-size:15px}
+th{background:#D4A94E;color:#111}
+tr:nth-child(even){background:#2a2a2a}
+.cerrado{color:#ff6b6b;font-weight:bold}
+.info{background:#D4A94E;color:#111;border-radius:14px;padding:22px;text-align:center;margin-top:32px}
+.info h2{color:#111}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin-top:12px}
+.btn2{background:#111;color:#fff}
+footer{text-align:center;padding:20px;color:#888;font-size:13px}
+.tag{font-size:13px;color:#D4A94E}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.jpg" alt="Donatella Pizzería">
+  <p>ARTESANAL • PURO SABOR</p>
+  <div id="estado" class="badge">Consultando horario...</div>
+</header>
+
+<nav>
+  <a href="#pizzas">Pizzas</a><a href="#empanadas">Empanadas</a><a href="#sandwiches">Sándwiches</a><a href="#plato">Al Plato</a><a href="#kids">Kids</a><a href="#horarios">Horarios</a><a href="#contacto">Pedir</a>
+</nav>
+
+<div class="container">
+
+<h2 id="pizzas">🍕 Pizzas</h2>
+<div class="sub">Tradicionales</div>
+<div class="grid">
+  <div class="card"><h3>Mozarella</h3><p>Mozarella 300gr., salsa de tomate y aceitunas.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Napolitana</h3><p>Mozarella, salsa de tomate, tomates a la plancha, oliva y aceitunas.</p><div class="price">$16.000</div></div>
+  <div class="card"><h3>Especial</h3><p>Mozarella, salsa de tomate, jamón y aceitunas.</p><div class="price">$16.000</div></div>
+  <div class="card"><h3>Calabresa</h3><p>Mozarella, salsa de tomate, calabresa, morrones asados y aceitunas.</p><div class="price">$16.000</div></div>
+  <div class="card"><h3>Fugazzeta</h3><p>Mozarella, salsa de pesto, cebolla cristalizada y aceitunas.</p><div class="price">$16.000</div></div>
+  <div class="card"><h3>Palmito</h3><p>Mozarella, salsa de tomate, huevo duro, palmito, salsa golf, pollo/jamón y aceitunas.</p><div class="price">$17.000</div></div>
+  <div class="card"><h3>Génova</h3><p>Mozarella, salsa de tomate, jamón crudo, rúcula, cherry y aceitunas.</p><div class="price">$17.000</div></div>
+</div>
+
+<div class="sub" style="margin-top:22px">Auténticas <span class="pill">$19.000</span></div>
+<div class="grid">
+  <div class="card"><h3>Del Bosque <span class="tag">(Masa Integral)</span></h3><p>Mozarella, salsa de tomate, espinaca salteada con gírgolas y semillas de girasol.</p><div class="price">$19.000</div></div>
+  <div class="card"><h3>Taranto</h3><p>Mozarella, salsa de tomate, tomates grillados, huevo duro, ternera especiada y aceitunas.</p><div class="price">$19.000</div></div>
+  <div class="card"><h3>Hulk <span class="tag">(Masa con espinaca)</span></h3><p>Mozarella, salsa de tomate, palta, cherry y rúcula.</p><div class="price">$19.000</div></div>
+  <div class="card"><h3>Vegetariana</h3><p>Mozarella, salsa de tomate, zuchini, berenjena, zapallitos al grill y lactonesa de zanahoria.</p><div class="price">$19.000</div></div>
+  <div class="card"><h3>Del Campo</h3><p>Mozarella criolla, salsa de tomate, mortadela con pistachos, morrones asados y aceitunas negras.</p><div class="price">$19.000</div></div>
+  <div class="card"><h3>Perazosa</h3><p>Mozarella, salsa de tomate, peras caramelizadas, roquefort y nueces.</p><div class="price">$19.000</div></div>
+</div>
+
+<h2 id="empanadas">🥟 Empanadas <span style="color:#fff;font-size:20px">$13.000</span></h2>
+<div class="grid">
+  <div class="card"><h3>Carne</h3><p>Cortada a cuchillo.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Pollo</h3><p>Clásica.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Árabe</h3><p>Clásica.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Queso</h3><p>Clásica.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Verduras</h3><p>Clásica.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Jamón y Queso</h3><p>Clásica.</p><div class="price">$13.000</div></div>
+  <div class="card"><h3>Chipanada - 3 porciones</h3><p>Chipá + empanada, el combo perfecto.</p><div class="price">$8.000</div></div>
+</div>
+
+<h2>Tartas <span style="color:#fff;font-size:20px">$12.000</span></h2>
+<div class="grid">
+  <div class="card"><h3>Jamón y Queso</h3><div class="price">$12.000</div></div>
+  <div class="card"><h3>Pollo y Vegetales</h3><div class="price">$12.000</div></div>
+  <div class="card"><h3>Capresse <span class="tag">masa integral</span></h3><div class="price">$12.000</div></div>
+  <div class="card"><h3>Humita <span class="tag">masa integral</span></h3><div class="price">$12.000</div></div>
+</div>
+
+<h2>🥗 Ensaladas <span style="color:#fff;font-size:20px">$12.000</span></h2>
+<div class="grid">
+  <div class="card"><h3>Andina</h3><p>Lechuga morada, cherry, zanahoria, choclo, quínoa, queso en cubos y palta.</p><div class="price">$12.000</div></div>
+  <div class="card"><h3>César</h3><p>Lechuga repollada, pechuga de pollo, crutones, queso parmesano, oliva y aliño césar.</p><div class="price">$12.000</div></div>
+</div>
+<p style="margin-top:10px;color:#bbb">Adicionales jamón o pollo: <b style="color:#D4A94E">$3.000</b></p>
+
+<h2 id="sandwiches">🥪 Sándwiches</h2>
+<div class="sub">Tradicionales <span class="pill">$12.000</span></div>
+<div class="grid">
+  <div class="card"><h3>Milanesa</h3><p>Masa baguette, milanesa, lechuga, tomate, huevo y queso.</p><div class="price">$12.000</div></div>
+  <div class="card"><h3>Lomito</h3><p>Masa baguette, lomito, lechuga, tomate, huevo y queso.</p><div class="price">$12.000</div></div>
+  <div class="card"><h3>Hamburguesa</h3><p>Pan brioche, medallón de vaca, lechuga, tomate, huevo y queso.</p><div class="price">$12.000</div></div>
+  <div class="card"><h3>Burger Vegetariana</h3><p>Pan brioche, medallón de lenteja y garbanzo, tomate, rúcula, huevo y queso.</p><div class="price">$12.000</div></div>
+</div>
+
+<div class="sub" style="margin-top:22px">Auténticos <span class="pill">$14.000</span></div>
+<div class="grid">
+  <div class="card"><h3>Milanesa Crispy</h3><p>Masa baguette, milanesa, huevo, jamón, queso, lechuga y tomates asados.</p><div class="price">$14.000</div></div>
+  <div class="card"><h3>Carne Desmechada</h3><p>Masa baguette, carne desmechada especiada, tomate, cebolla morada y queso fundido al verdeo con huevo abierto.</p><div class="price">$14.000</div></div>
+  <div class="card"><h3>Burguer Parrillera</h3><p>Pan brioche, medallón de vaca/cerdo 120g, chimi, pasta de morrón asado, tomate, queso criollo y huevo frito.</p><div class="price">$14.000</div></div>
+  <div class="card"><h3>Burguer Veggie Yin Yang</h3><p>Pan brioche, medallón empanado de espinaca y hongos, pasta de morrones asados, lechuga morada, tybo y huevo a la plancha.</p><div class="price">$14.000</div></div>
+  <div class="card"><h3>Burguer Donatella</h3><p>Pan brioche, medallón de vaca 120g, tomate, queso cheddar en feta, panceta salteada y huevo frito.</p><div class="price">$14.000</div></div>
+</div>
+
+<h2 id="plato">🍽️ Al Plato <span style="color:#fff;font-size:20px">$15.000</span></h2>
+<div class="card"><h3>Mila de Peceto Napo o a Caballo</h3><p>Guarnición: arroz, ensalada mixta o frita.</p><div class="price">$15.000</div></div>
+<div class="card" style="margin-top:12px"><h3>Matambre Napo o a Caballo</h3><p>Guarnición: arroz, ensalada mixta o frita.</p><div class="price">$15.000</div></div>
+
+<h2 id="kids">👧 Menú Kids <span style="color:#fff;font-size:20px">$12.000</span></h2>
+<div class="grid">
+  <div class="card"><h3>Burguer Kids</h3><p>Lechuga, tomate, queso, medallón de vaca y papas fritas.</p><div class="price">$12.000</div></div>
+  <div class="card"><h3>Patitas de Pollo</h3><p>Seis patitas de pollo y papas fritas.</p><div class="price">$12.000</div></div>
+</div>
+
+<h2>💳 Medios de Pago</h2>
+<div class="card"><p>Efectivo, Transferencia, Débito<br><b>Alias:</b> QUERICODONATELLA (Mercado Pago)</p><p style="margin-top:10px"><b>Aderezos:</b> Apio, Ajo, Ají, Mayo, Savora, Ketchup</p></div>
+
+<h2 id="horarios">🕒 Horarios</h2>
+<table>
+<tr><th>Día</th><th>Mañana</th><th>Noche</th></tr>
+<tr><td>Lunes</td><td>11:30 - 14:30</td><td>20:00 - 00:00</td></tr>
+<tr><td>Martes</td><td>11:30 - 14:30</td><td class="cerrado">No abrimos</td></tr>
+<tr><td>Miércoles</td><td>11:30 - 14:30</td><td>20:00 - 00:00</td></tr>
+<tr><td>Jueves</td><td>11:30 - 14:30</td><td>20:00 - 00:00</td></tr>
+<tr><td>Viernes</td><td>11:30 - 14:30</td><td>20:00 - 00:30</td></tr>
+<tr><td>Sábado</td><td>12:00 - 14:30</td><td>20:00 - 00:30</td></tr>
+<tr><td>Domingo</td><td class="cerrado">No abrimos</td><td>20:00 - 00:00</td></tr>
+</table>
+
+<div class="info" id="contacto">
+  <h2>📍 Encontranos</h2>
+  <p><b>Dirección:</b> 452 A Casa 32, Salta</p>
+  <p><b>WhatsApp:</b> 387 612-8833</p>
+  <a class="btn" href="https://wa.me/5493876128833?text=Hola%20Donatella!%20Quiero%20hacer%20un%20pedido." target="_blank">Pedir por WhatsApp 📲</a><br>
+  <a class="btn btn2" href="//maps.app.goo.gl/yj59ZWpsRvmJrYTA6" target="_blank">Cómo llegar</a>
+</div>
+
+</div>
+<footer>© 2026 Donatella Pizzería - Artesanal, Puro Sabor</footer>
+
+<script>
+function abierto(){
+  const now=new Date(); const dia=now.getDay(); const h=now.getHours()+now.getMinutes()/60;
+  const horarios={1:[[11.5,14.5],[20,24]],2:[[11.5,14.5]],3:[[11.5,14.5],[20,24]],4:[[11.5,14.5],[20,24]],5:[[11.5,14.5],[20,24.5]],6:[[12,14.5],[20,24.5]],0:[[20,24]]};
+  const hoy=horarios[dia]||[]; const isOpen=hoy.some(([a,b])=>h>=a && h<b);
+  document.getElementById('estado').textContent = isOpen ? '🟢 ABIERTO AHORA - Pedí por WhatsApp' : '🔴 CERRADO AHORA - Volvemos pronto';
+  document.getElementById('estado').style.background = isOpen ? '#25D366' : '#555';
+}
+abierto();
+</script>
+</body>
+</html>
